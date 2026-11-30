@@ -2,6 +2,16 @@
 
 不開剪輯軟體，畫面、字幕、配音全部由程式產生。
 
+## 先看示範：江之島電鐵線・夕陽海景列車
+
+[![江之島電鐵綠色列車沿海岸駛過，夕陽映在海面上](examples/enoden-sunset/frame-20.png)](https://whocare-lab.github.io/claude-animation-teaching/enoden-sunset.html)
+
+**[立即播放](https://whocare-lab.github.io/claude-animation-teaching/enoden-sunset.html)**
+
+26 秒、1920×1080、Three.js 程式生成、打開即播放；點畫面可重播。
+
+[enoden-sunset.html](enoden-sunset.html) · [storyboard.json](storyboard.json)
+
 這個倉庫整理了完整做法，並把提示詞拆成獨立檔案，方便直接複製使用。
 
 - 線上教學頁：開啟 GitHub Pages 後可用（步驟見下方）
@@ -36,11 +46,16 @@
 
 ```
 claude-animation-teaching/
-├─ index.html              線上教學頁
-├─ README.md               本說明
-├─ prompts/                提示詞（A–G）
+├─ index.html                      線上首頁
+├─ README.md                       本說明
+├─ enoden-sunset.html              夕陽海景列車（可播放，在根目錄）
+├─ storyboard.json                 示範分鏡（在根目錄）
+├─ prompts/                        提示詞（A–G）
 └─ examples/
-   └─ enoden-sunset/       3D 示範案例（獨立路徑）
+   └─ enoden-sunset/               示範說明與靜態畫面（此資料夾沒有 HTML）
+      ├─ README.md
+      ├─ storyboard.json
+      └─ frame-20.png
 ```
 
 ## 如何開啟 GitHub Pages
@@ -56,7 +71,7 @@ claude-animation-teaching/
 
 ## 注意事項
 
-- 江之島電鐵案例僅為 3D 示範，與主產線（2D 教學動畫）不同，已獨立放置。
+- 江之島電鐵案例是 3D 示範（Three.js），與主產線的 2D 教學動畫不同。可播放的影片在根目錄 `enoden-sunset.html`，頁首即可開啟。
 - API 金鑰只放環境變數，勿貼進提示詞或程式。
 
 ## 授權

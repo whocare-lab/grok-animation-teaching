@@ -4,5 +4,146 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>用程式碼拍動畫｜Claude 教學動畫完整產線與提示詞模板</title>
-... (full content of the HTML file) ...
+<meta name="description" content="先看江之島電鐵線夕陽海景列車：26 秒、1920×1080、Three.js 程式生成、打開即播放。">
+<style>
+  :root {
+    --ink: #2a211c;
+    --muted: #5c4a40;
+    --sea: #0f5f66;
+    --green: #1b6b43;
+    --green-dark: #145234;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    color: var(--ink);
+    font-family: "PingFang TC", "Noto Sans CJK TC", "Microsoft JhengHei", "Heiti TC", sans-serif;
+    background:
+      radial-gradient(900px 420px at 50% -8%, #ffe7b8 0%, transparent 62%),
+      linear-gradient(180deg, #ffd4a8 0%, #f6c7a6 22%, #f7f1ea 58%, #e6eef0 100%);
+  }
+  main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 40px 20px 72px;
+  }
+  .kicker {
+    margin: 0 0 10px;
+    font-size: 0.92rem;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+  }
+  h1 {
+    margin: 0;
+    font-size: clamp(1.7rem, 4vw, 2.35rem);
+    font-weight: 700;
+    line-height: 1.35;
+    letter-spacing: 0.01em;
+    text-wrap: balance;
+  }
+  h1 .break { display: none; }
+  @media (max-width: 640px) {
+    h1 .break { display: inline; }
+  }
+  .site {
+    margin: 10px 0 0;
+    color: var(--muted);
+    font-size: 0.98rem;
+    line-height: 1.6;
+  }
+  .still {
+    display: block;
+    margin-top: 28px;
+    border-radius: 18px;
+    overflow: hidden;
+    line-height: 0;
+    box-shadow: 0 22px 50px rgba(90, 42, 12, 0.18);
+    outline: none;
+  }
+  .still img {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #1c140f;
+  }
+  .still:focus-visible {
+    box-shadow: 0 0 0 3px #fff, 0 0 0 6px var(--green);
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px 22px;
+    margin-top: 22px;
+  }
+  .play {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--green);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.15rem;
+    line-height: 1;
+    padding: 15px 26px;
+    border-radius: 999px;
+    box-shadow: 0 10px 24px rgba(27, 107, 67, 0.28);
+  }
+  .play:hover { background: var(--green-dark); }
+  .play:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+    box-shadow: 0 0 0 6px var(--green-dark);
+  }
+  .tri {
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 7px 0 7px 12px;
+    border-color: transparent transparent transparent #fff;
+  }
+  .desc {
+    margin: 0;
+    color: var(--muted);
+    line-height: 1.7;
+  }
+  nav {
+    margin-top: 36px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(42, 33, 28, 0.12);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 22px;
+  }
+  nav a {
+    color: var(--sea);
+    font-weight: 600;
+  }
+  nav a:focus-visible {
+    outline: 2px solid var(--sea);
+    outline-offset: 3px;
+  }
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">先看示範</p>
+  <h1>江之島電鐵線・<br class="break">夕陽海景列車</h1>
+  <p class="site">用程式碼拍動畫｜Claude 教學動畫完整產線與提示詞模板</p>
+  <a class="still" href="enoden-sunset.html">
+    <img src="examples/enoden-sunset/frame-20.png" width="1920" height="1080" alt="江之島電鐵綠色列車沿海岸駛過，夕陽映在海面上">
+  </a>
+  <div class="actions">
+    <a class="play" href="enoden-sunset.html"><span class="tri" aria-hidden="true"></span>立即播放</a>
+    <p class="desc">26 秒、1920×1080、Three.js 程式生成、打開即播放；點畫面可重播。</p>
+  </div>
+  <nav>
+    <a href="https://github.com/whocare-lab/claude-animation-teaching/blob/main/README.md">閱讀 README</a>
+    <a href="https://github.com/whocare-lab/claude-animation-teaching/tree/main/prompts">提示詞 A–G</a>
+  </nav>
+</main>
+</body>
 </html>
