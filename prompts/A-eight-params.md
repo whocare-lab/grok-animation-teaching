@@ -1,6 +1,6 @@
 # A｜八參數總提示（填空版）
 
-適用：Claude／Claude Code／Grok 皆可
+適用：Grok／Grok Bot 皆可
 
 一次給齊八個參數。它會先交分鏡給你確認，再開始做。
 

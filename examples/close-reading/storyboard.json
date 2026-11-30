@@ -1,0 +1,315 @@
+{
+  "title": "英文文獻輕鬆讀：免費 AI Skill close-reading",
+  "role": "教學動畫導演",
+  "audience": "博士生、研究生、需要精讀英文文獻的人",
+  "tone": "清晰、實用、有點親切",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration_seconds": 54.0,
+    "total_frames": 1620,
+    "container": "single self-contained HTML",
+    "engine": "GSAP timeline driven by t = frameIndex / 30 (paused timeline; no wall-clock film time)"
+  },
+  "design": {
+    "background": "#0D1B2A",
+    "accent": "#00D4FF",
+    "card": "#FFFFFF",
+    "card_muted_text": "#5A6A7A",
+    "body_text_on_dark": "#E8EEF4",
+    "font": "Noto Sans TC",
+    "font_stack": "\"Noto Sans TC\",\"Noto Sans CJK TC\",\"PingFang TC\",\"Microsoft JhengHei\",\"Noto Sans CJK JP\",\"Hiragino Sans\",sans-serif",
+    "style": "清晰卡片式教學動畫",
+    "highlight_colors_pdf": {
+      "yellow": "#FFE066",
+      "green": "#7DDA9A",
+      "blue": "#7EB6FF",
+      "red": "#FF8A8A"
+    }
+  },
+  "motion": {
+    "card_in": "0.6s ease-out",
+    "card_out": "0.6s ease-out",
+    "emphasis": "數字與關鍵詞以強調色 #00D4FF 或字級放大突出",
+    "random": false,
+    "easing_note": "全程固定時間軸，不用隨機延遲或隨機位移"
+  },
+  "constraints": {
+    "no_math_random": true,
+    "no_date_now": true,
+    "procedural_only": true,
+    "no_external_network_at_runtime": true
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "name": "開場・痛點",
+      "start": 0.0,
+      "end": 8.0,
+      "duration": 8.0,
+      "purpose": "點出每週要讀多篇英文文獻的負擔",
+      "visual": "深藍全畫面。畫面中央偏左出現主標。右側三張白色文獻卡片依序疊入，每張卡片上有模擬英文標題線條（程式繪製，不是真實論文）。卡片略帶傾斜層疊，像一週要處理的文獻堆在桌上。",
+      "on_screen_text": [
+        {
+          "t": "0.4-8.0",
+          "role": "kicker",
+          "text": "英文文獻輕鬆讀"
+        },
+        {
+          "t": "1.0-8.0",
+          "role": "headline",
+          "text": "每週，都要讀多篇英文文獻"
+        },
+        {
+          "t": "2.4-8.0",
+          "role": "sub",
+          "text": "精讀主張、核對證據、寫下詮釋——很花時間"
+        }
+      ],
+      "motion": "0.0–0.4 深藍淡入。主標 0.6s ease-out 從下方 24px 入。三張文獻卡分別於 2.6 / 3.4 / 4.2 秒以 0.6s ease-out 依序入。關鍵詞「多篇」以 #00D4FF 突出。「每週」作為時間詞輕輕強調。7.2–8.0 痛點卡與副標 0.6s ease-out 出。",
+      "voice_feel": "先承認痛點，不說教"
+    },
+    {
+      "id": 2,
+      "name": "介紹 Skill",
+      "start": 8.0,
+      "end": 18.0,
+      "duration": 10.0,
+      "purpose": "示範使用方式：上傳 PDF，再說「請精讀這篇文獻」",
+      "visual": "左側一張大白卡，模擬 PDF 上傳區（文件圖示 + 檔名線條 + 「上傳 PDF」）。右側出現一句使用者指令卡，文字為「請精讀這篇文獻」。上方或卡間小標指出這是免費 AI Skill close-reading。",
+      "on_screen_text": [
+        {
+          "t": "8.2-18.0",
+          "role": "section",
+          "text": "怎麼用"
+        },
+        {
+          "t": "8.6-18.0",
+          "role": "step1",
+          "text": "1  上傳 PDF"
+        },
+        {
+          "t": "11.2-18.0",
+          "role": "step2",
+          "text": "2  說：「請精讀這篇文獻」"
+        },
+        {
+          "t": "14.0-18.0",
+          "role": "skill",
+          "text": "免費 AI Skill　close-reading"
+        }
+      ],
+      "motion": "上傳卡 8.2 起 0.6s ease-out 入。步驟數字 1、2 以強調色放大。指令句「請精讀這篇文獻」在 11.8 起以打字感逐字顯現，但逐字時序固定（每字固定間隔，非隨機）。17.2–18.0 本段卡 0.6s ease-out 出，或交叉過渡到三大產出。",
+      "notes": "指令句必須完整可讀：請精讀這篇文獻"
+    },
+    {
+      "id": 3,
+      "name": "三大產出",
+      "start": 18.0,
+      "end": 42.0,
+      "duration": 24.0,
+      "purpose": "清楚呈現三個產出，每個都能單獨辨識",
+      "intro": {
+        "t": "18.0-20.2",
+        "on_screen_text": [
+          "會得到三樣東西"
+        ],
+        "motion": "小標 0.6s ease-out 入，隨後讓位給第一張產出卡"
+      },
+      "beats": [
+        {
+          "id": "3a",
+          "name": "精讀卡（.md）",
+          "start": 20.2,
+          "end": 27.4,
+          "duration": 7.2,
+          "on_screen_text": [
+            "01",
+            "精讀卡（.md）",
+            "固定格式",
+            "主張",
+            "證據",
+            "詮釋"
+          ],
+          "visual": "左側大號「01」強調色。右側一張白卡，檔名列顯示 example.md。卡內三個固定欄位依序展開：主張、證據、詮釋。每個欄位有短標籤＋模擬內文線條（不要寫成真實論文引用）。底部小字「固定格式」。",
+          "motion": "整卡 0.6s ease-out 入。主張 / 證據 / 詮釋 三個欄位在 21.2 / 22.4 / 23.6 各以 0.6s ease-out 依序入。「01」「.md」「主張／證據／詮釋」為突出關鍵。26.8–27.4 卡 0.6s ease-out 出。"
+        },
+        {
+          "id": "3b",
+          "name": "彩色標註 PDF",
+          "start": 27.4,
+          "end": 34.6,
+          "duration": 7.2,
+          "on_screen_text": [
+            "02",
+            "彩色標註 PDF",
+            "黃",
+            "綠",
+            "藍",
+            "紅"
+          ],
+          "visual": "左側大號「02」。右側模擬 PDF 頁面（白底、多行英文線條）。頁面上依序出現四道螢光標註：黃、綠、藍、紅。頁面下方或右側放四色圖例色塊，色名清楚可讀。不要替四色編造「主張／證據」等對應意義。",
+          "motion": "整卡 0.6s ease-out 入。四色標註於 28.4 / 29.4 / 30.4 / 31.4 各以 0.6s ease-out 依序畫上。圖例四色同時可辨。34.0–34.6 卡 0.6s ease-out 出。"
+        },
+        {
+          "id": "3c",
+          "name": "逐段中英對照",
+          "start": 34.6,
+          "end": 42.0,
+          "duration": 7.4,
+          "on_screen_text": [
+            "03",
+            "逐段中英對照",
+            "English",
+            "中文"
+          ],
+          "visual": "左側大號「03」。右側一張白卡分成左右兩欄。左欄標「English」，右欄標「中文」。兩欄各有 2–3 段對齊的段落塊，以程式繪製的線條代表文字，左右段落以細引線或相同段號（①②③）對齊，表現「逐段」對照。不要寫長篇真實論文段落。",
+          "motion": "整卡 0.6s ease-out 入。段 1、2、3 於 35.6 / 36.8 / 38.0 成對（英+中同時）以 0.6s ease-out 入。「03」「逐段」「中英對照」為突出關鍵。41.4–42.0 卡 0.6s ease-out 出。"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "使用方式・GitHub",
+      "start": 42.0,
+      "end": 49.0,
+      "duration": 7.0,
+      "purpose": "告訴觀眾到哪裡取得 Skill",
+      "visual": "中央一張白卡。上方小標「使用方式」。主體是清楚可複製、可讀的 GitHub 路徑。可用簡潔的倉庫／連結卡外觀（圖示程式繪製）。路徑必須完整顯示，不可截斷成看不懂的樣子。",
+      "on_screen_text": [
+        {
+          "t": "42.2-49.0",
+          "role": "section",
+          "text": "使用方式"
+        },
+        {
+          "t": "42.8-49.0",
+          "role": "link",
+          "text": "github.com/whocare-lab/close-reading"
+        },
+        {
+          "t": "44.4-49.0",
+          "role": "hint",
+          "text": "whocare-lab / close-reading"
+        }
+      ],
+      "motion": "卡 42.2 起 0.6s ease-out 入。路徑文字以等寬或略大字級呈現，倉庫名 close-reading 以 #00D4FF 或加粗突出。48.4–49.0 卡 0.6s ease-out 出。"
+    },
+    {
+      "id": 5,
+      "name": "結尾・鼓勵試用",
+      "start": 49.0,
+      "end": 54.0,
+      "duration": 5.0,
+      "purpose": "收束並鼓勵立刻試用",
+      "visual": "回到深藍。中央主標＋一句親切鼓勵與「現在就試試」按鈕。下方下三分之一是精簡的石頭哥品牌列：左側圓形大頭照（真實照片，細強調色外框），右側姓名、頭銜一行、Vocus 網址。GitHub 路徑已在第 4 段出現，這裡不再重複。",
+      "on_screen_text": [
+        {
+          "t": "49.4-54.0",
+          "role": "headline",
+          "text": "下次精讀，先讓它幫你理一次"
+        },
+        {
+          "t": "50.6-54.0",
+          "role": "cta",
+          "text": "現在就試試"
+        },
+        {
+          "t": "51.4-54.0",
+          "role": "brand_name",
+          "text": "石頭哥"
+        },
+        {
+          "t": "51.4-54.0",
+          "role": "brand_titles",
+          "text": "元智DBA博士生｜教育部部定講師｜27年半導體品管副處｜元智大學業師｜明新科大講師"
+        },
+        {
+          "t": "51.4-54.0",
+          "role": "brand_url",
+          "text": "vocus.cc/user/@iiStone"
+        }
+      ],
+      "motion": "主標 49.4 起 0.6s ease-out 入。「現在就試試」50.6 起以強調色按鈕樣式 0.6s ease-out 入。石頭哥品牌列 51.4 起 0.6s ease-out 入。主標、按鈕、品牌列一路停留到 54.0，不再整體淡出；54.0 停在結尾卡（不循環，可點擊重播）。",
+      "brand": {
+        "name": "石頭哥",
+        "titles": "元智DBA博士生｜教育部部定講師｜27年半導體品管副處｜元智大學業師｜明新科大講師",
+        "url": "https://vocus.cc/user/@iiStone",
+        "avatar": "brand/avatar.png (real photo, circular crop, embedded)",
+        "narrated": false
+      }
+    }
+  ],
+  "acceptance": [
+    "三大功能清楚可辨：精讀卡（.md）、彩色標註 PDF、逐段中英對照",
+    "節奏適合教學，不會過快或長時間停死",
+    "總長 54.0 秒，不超過 60 秒",
+    "卡片進出皆為 0.6s ease-out",
+    "畫面無裁切、無閃爍；鎌倉式亂碼不可出現，中文必須正確",
+    "站名以外本文指定字必須可讀：請精讀這篇文獻、主張、證據、詮釋、黃綠藍紅、逐段中英對照、whocare-lab/close-reading",
+    "語音解說每句在所屬段落內結束，不重疊下一段",
+    "結尾品牌列精簡：石頭哥、頭銜原順序、vocus.cc/user/@iiStone 完整可讀"
+  ],
+  "narration": {
+    "engine": "edge-tts (Microsoft neural TTS)",
+    "voice": "zh-TW-HsiaoChenNeural",
+    "language": "zh-TW",
+    "file": "audio/narration.mp3",
+    "note": "每句固定起點，實測長度皆在該段結束前收尾，不跨段。石頭哥頭銜不念。",
+    "track": [
+      {
+        "id": "s1",
+        "start": 0.6,
+        "end": 7.335,
+        "text": "每週，都要讀多篇英文文獻。精讀主張、核對證據、寫下詮釋，很花時間。"
+      },
+      {
+        "id": "s2",
+        "start": 8.5,
+        "end": 16.493,
+        "text": "現在只要兩步：先上傳 PDF，再說一句「請精讀這篇文獻」。這是免費的 AI Skill，close-reading。"
+      },
+      {
+        "id": "s3",
+        "start": 18.1,
+        "end": 19.493,
+        "text": "你會得到三樣東西。"
+      },
+      {
+        "id": "s3a",
+        "start": 20.6,
+        "end": 26.393,
+        "text": "第一，精讀卡。Markdown 固定格式，列出主張、證據、詮釋。"
+      },
+      {
+        "id": "s3b",
+        "start": 28.0,
+        "end": 33.259,
+        "text": "第二，彩色標註 PDF。黃綠藍紅四色，重點一眼找到。"
+      },
+      {
+        "id": "s3c",
+        "start": 35.2,
+        "end": 40.149,
+        "text": "第三，逐段中英對照。一段對一段，對著讀不吃力。"
+      },
+      {
+        "id": "s4",
+        "start": 42.6,
+        "end": 48.04,
+        "text": "使用方式很簡單。到 GitHub 搜尋 whocare-lab 的 close-reading，就能取得。"
+      },
+      {
+        "id": "s5",
+        "start": 49.5,
+        "end": 53.764,
+        "text": "下次精讀，先讓它幫你理一次。現在就試試。"
+      }
+    ]
+  },
+  "player": {
+    "autoplay": "開啟即從 t=0 播放畫面（不設首屏）。嘗試帶聲音自動播放；若瀏覽器擋下聲音，畫面照常播放，第一次點擊畫面即從當下時間 t 開始語音。",
+    "replay": "影片播放中（已有聲音）或播完後點擊畫面，畫面與語音一起從 0 重播"
+  }
+}

@@ -1,0 +1,94 @@
+{
+ "voice": "zh-TW-HsiaoChenNeural",
+ "engine": "edge-tts (Microsoft neural TTS)",
+ "lines": [
+  {
+   "id": "s1",
+   "start": 0.6,
+   "end": 7.335,
+   "duration": 6.735,
+   "window_end": 7.4,
+   "fits": true,
+   "rate": "+15%",
+   "text": "每週，都要讀多篇英文文獻。精讀主張、核對證據、寫下詮釋，很花時間。",
+   "tts_text": "每週，都要讀多篇英文文獻。精讀主張、核對證據、寫下詮釋，很花時間。"
+  },
+  {
+   "id": "s2",
+   "start": 8.5,
+   "end": 16.493,
+   "duration": 7.993,
+   "window_end": 17.2,
+   "fits": true,
+   "rate": "+10%",
+   "text": "現在只要兩步：先上傳 PDF，再說一句「請精讀這篇文獻」。這是免費的 AI Skill，close-reading。",
+   "tts_text": "現在只要兩步：先上傳 P D F，再說一句「請精讀這篇文獻」。這是免費的 A I Skill，close reading。"
+  },
+  {
+   "id": "s3",
+   "start": 18.1,
+   "end": 19.493,
+   "duration": 1.393,
+   "window_end": 19.6,
+   "fits": true,
+   "rate": "+12%",
+   "text": "你會得到三樣東西。",
+   "tts_text": "你會得到三樣東西。"
+  },
+  {
+   "id": "s3a",
+   "start": 20.6,
+   "end": 26.393,
+   "duration": 5.793,
+   "window_end": 26.6,
+   "fits": true,
+   "rate": "+12%",
+   "text": "第一，精讀卡。Markdown 固定格式，列出主張、證據、詮釋。",
+   "tts_text": "第一，精讀卡。Markdown 固定格式，列出主張、證據、詮釋。"
+  },
+  {
+   "id": "s3b",
+   "start": 28.0,
+   "end": 33.259,
+   "duration": 5.259,
+   "window_end": 33.8,
+   "fits": true,
+   "rate": "+12%",
+   "text": "第二，彩色標註 PDF。黃綠藍紅四色，重點一眼找到。",
+   "tts_text": "第二，彩色標註 P D F。黃綠藍紅四色，重點一眼找到。"
+  },
+  {
+   "id": "s3c",
+   "start": 35.2,
+   "end": 40.149,
+   "duration": 4.949,
+   "window_end": 41.2,
+   "fits": true,
+   "rate": "+5%",
+   "text": "第三，逐段中英對照。一段對一段，對著讀不吃力。",
+   "tts_text": "第三，逐段中英對照。一段對一段，對著讀不吃力。"
+  },
+  {
+   "id": "s4",
+   "start": 42.6,
+   "end": 48.04,
+   "duration": 5.44,
+   "window_end": 48.2,
+   "fits": true,
+   "rate": "+10%",
+   "text": "使用方式很簡單。到 GitHub 搜尋 whocare-lab 的 close-reading，就能取得。",
+   "tts_text": "使用方式很簡單。到 GitHub 搜尋 who care lab 的 close reading，就能取得。"
+  },
+  {
+   "id": "s5",
+   "start": 49.5,
+   "end": 53.764,
+   "duration": 4.264,
+   "window_end": 53.8,
+   "fits": true,
+   "rate": "+12%",
+   "text": "下次精讀，先讓它幫你理一次。現在就試試。",
+   "tts_text": "下次精讀，先讓它幫你理一次。現在就試試。"
+  }
+ ]
+}

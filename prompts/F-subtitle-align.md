@@ -1,6 +1,6 @@
 # F｜逐字字幕對齊
 
-適用：Claude Code
+適用：Grok Bot
 
 使用 Whisper 取得字級時間戳。
 

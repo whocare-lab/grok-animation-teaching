@@ -1,6 +1,6 @@
 # C｜完整產線（畫面→配音→字幕→MP4）
 
-適用：Claude Code（需 Node.js、ffmpeg、Python）
+適用：Grok Bot（需 Node.js、ffmpeg、Python）
 
 把分鏡變成完整影片。
 
