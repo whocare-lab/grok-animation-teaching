@@ -8,11 +8,19 @@
 
 ---
 
+## 致謝
+
+這份教學整理自《數位敘事力期刊》在 Facebook 公開分享的 Reels 影片與提示詞。感謝原作者無私分享，讓我有機會把內容重新組織成更容易複製使用的教學頁面。
+
+原影片連結：https://www.facebook.com/share/v/1DBkA1pYDP/?mibextid=wwXIfr
+
+---
+
 ## 先看兩支影片
 
 ### 1. 江之島電鐵線・夕陽海景列車
 
-[![江之島電鐵綠色列車沿海岸駛過，夕陽映在海面上](examples/enoden-sunset/still.jpg)](https://whocare-lab.github.io/grok-animation-teaching/enoden-sunset.html)
+[![ 江之島電鐵綠色列車沿海岸駛過，夕陽映在海面上](examples/enoden-sunset/still.jpg)](https://whocare-lab.github.io/grok-animation-teaching/enoden-sunset.html)
 
 **[立即播放](https://whocare-lab.github.io/grok-animation-teaching/enoden-sunset.html)**
 
@@ -24,14 +32,14 @@
 
 ### 2. 英文文獻輕鬆讀：免費 AI Skill close-reading
 
-[![英文文獻輕鬆讀開場：每週都要讀多篇英文文獻](examples/close-reading/still-01.jpg)](https://whocare-lab.github.io/grok-animation-teaching/close-reading.html)
+[![ 英文文獻輕鬆讀開場：每週都要讀多篇英文文獻](examples/close-reading/still-01.jpg)](https://whocare-lab.github.io/grok-animation-teaching/close-reading.html)
 
 **[立即播放](https://whocare-lab.github.io/grok-animation-teaching/close-reading.html)**
 
 打開即開始播放畫面。若瀏覽器擋住聲音，第一次點擊會從當時的時間開始語音；再點一次，從 0 重播。
 
-[![彩色標註 PDF，黃綠藍紅四色](examples/close-reading/still-02.jpg)](https://whocare-lab.github.io/grok-animation-teaching/close-reading.html)
-[![結尾畫面：下次精讀，先讓它幫你理一次，下方是石頭哥品牌](examples/close-reading/still-end.jpg)](https://whocare-lab.github.io/grok-animation-teaching/close-reading.html)
+[![ 彩色標註 PDF，黃綠藍紅四色](examples/close-reading/still-02.jpg)](https://whocare-lab.github.io/grok-animation-teaching/close-reading.html)
+[![ 結尾畫面：下次精讀，先讓它幫你理一次，下方是石頭哥品牌](examples/close-reading/still-end.jpg)](https://whocare-lab.github.io/grok-animation-teaching/close-reading.html)
 
 - [close-reading.html](close-reading.html)（根目錄，可播放）
 - [examples/close-reading/storyboard.json](examples/close-reading/storyboard.json)
@@ -46,8 +54,6 @@ frame(t) = f(狀態, t)
 ```
 
 所以可以用 HTML + CSS + GSAP（或 Remotion、Manim）寫出「第幾秒、哪個東西、移到哪裡」，讓瀏覽器畫出每一格，再用程式逐格截圖、交給 ffmpeg 合成影片。這叫做宣告式動畫。
-
-**本片致謝：今日看到《數位敘事力期刊》分享的Reels 影片+無私分享的提示詞，石頭哥才有辦法整理完成這支教學分享。感恩。**
 
 ## 二、產線七步驟
 
