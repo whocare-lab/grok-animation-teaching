@@ -1,0 +1,87 @@
+{
+  "title": "江之島電鐵線・夕陽海景列車",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration_sec": 26,
+    "renderer": "Three.js WebGL",
+    "audio": "none",
+    "captions": "無旁白；站名以程式繪製，字型優先 Noto Sans TC"
+  },
+  "palette": {
+    "sunset_gold": "#E8A045",
+    "sunset_orange": "#D4652F",
+    "dusk_purple": "#3A2A4A",
+    "sea_deep": "#14283F",
+    "enoden_green": "#2D6B3A",
+    "enoden_cream": "#F2EDE4"
+  },
+  "light": {
+    "time_of_day": "黃金時刻轉黃昏",
+    "sun": "低懸於西側海平線，暖色主光",
+    "sea": "鏡面反射帶與輕微波浪",
+    "mood": "安靜、電影感、略帶懷舊"
+  },
+  "easing": "自然慣性，平穩巡航，不使用彈跳緩動",
+  "scenes": [
+    {
+      "id": "scene-01",
+      "duration_sec": 5,
+      "start_sec": 0,
+      "end_sec": 5,
+      "visual_intent": "夕陽下的海面與遠方 Enoden 列車駛來",
+      "camera": "低角度海景，幾乎靜止的緩慢前推；列車由遠而近，車頭燈可見",
+      "action": [
+        "海面輕湧，夕陽反射帶",
+        "遠處綠白列車沿海岸接近",
+        "軌道與電桿形成透視線"
+      ],
+      "transition_in": "fade",
+      "fade_in_sec": 1.2
+    },
+    {
+      "id": "scene-02",
+      "duration_sec": 6,
+      "start_sec": 5,
+      "end_sec": 11,
+      "visual_intent": "列車經過平交道，警報燈閃爍，欄杆放下",
+      "camera": "平交道路側略低角度，海面在軌道後方；列車通過時輕微跟拍",
+      "action": [
+        "雙紅警報燈交替閃爍（決定性頻率，約 1.2 Hz）",
+        "欄杆於開場約 0.8 秒內放下並保持",
+        "列車以巡航速度完整通過畫面"
+      ],
+      "transition_in": "cut"
+    },
+    {
+      "id": "scene-03",
+      "duration_sec": 8,
+      "start_sec": 11,
+      "end_sec": 19,
+      "visual_intent": "列車駛過鎌倉高校前站月台，可見站名與海景",
+      "camera": "月台或對向軌道側，站名牌「鎌倉高校前」入鏡，後方可見海",
+      "action": [
+        "月台、站名、簡易雨棚可辨",
+        "列車通過，車窗映出夕陽",
+        "鏡頭平滑鎖定或極慢移動"
+      ],
+      "transition_in": "smooth"
+    },
+    {
+      "id": "scene-04",
+      "duration_sec": 7,
+      "start_sec": 19,
+      "end_sec": 26,
+      "visual_intent": "列車沿海岸線繼續前行，夕陽灑在車窗與海面上",
+      "camera": "車外平行追蹤，海與夕陽在背景",
+      "action": [
+        "列車沿海岸續行",
+        "車窗與海面的金色反射",
+        "最後約 1.5 秒淡出至黑"
+      ],
+      "transition_in": "fade",
+      "fade_out_sec": 1.5
+    }
+  ]
+}
