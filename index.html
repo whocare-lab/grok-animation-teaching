@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>用程式碼拍動畫｜完整產線與可複製提示詞</title>
-<meta name="description" content="先看兩支可播放的影片：江之島電鐵線・夕陽海景列車，以及英文文獻輕鬆讀。接著是石頭哥整理的程式碼拍動畫講義與可複製提示詞。">
+<title>用程式碼拍動畫｜AI 教學影片產線</title>
+<meta name="description" content="先看兩支可播放的影片：江之島電鐵線・夕陽海景列車，以及英文文獻輕鬆讀。接著是石頭哥整理的程式碼拍動畫講義。">
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#0f1214);--ink:light-dark(#111111,#eceff1);--mute:light-dark(#5b6168,#9aa3ab);
@@ -86,7 +86,7 @@ ol,ul{padding-inline-start:1.3em;margin:0 0 12px}li{margin:4px 0}
 <header class="band">
  <div class="wrap">
   <h1>用程式碼拍動畫：一支教學影片的完整產線</h1>
-  <p class="lead">不開剪輯軟體，畫面、字幕、配音全部由程式產生。先看下面兩支，打開就能播放。做法與可複製提示詞接在影片後面。</p>
+  <p class="lead">不開剪輯軟體，畫面、字幕、配音全部由程式產生。先看下面兩支，打開就能播放。做法接在影片後面。</p>
   <p class="small brand">石頭哥｜元智DBA博士生｜教育部部定講師｜27年半導體品管副處｜元智大學業師｜明新科大講師<br><a href="https://vocus.cc/user/@iiStone">https://vocus.cc/user/@iiStone</a></p>
  </div>
 </header>
@@ -103,12 +103,11 @@ ol,ul{padding-inline-start:1.3em;margin:0 0 12px}li{margin:4px 0}
     </a>
     <a class="play" href="enoden-sunset.html"><span class="tri" aria-hidden="true"></span>立即播放</a>
     <p class="desc">26 秒、1920×1080、Three.js、無旁白。打開即播放；點畫面可重播。</p>
-    <p class="small"><a href="https://whocare-lab.github.io/claude-animation-teaching/enoden-sunset.html">https://whocare-lab.github.io/claude-animation-teaching/enoden-sunset.html</a></p>
+    <p class="small"><a href="https://whocare-lab.github.io/grok-animation-teaching/enoden-sunset.html">https://whocare-lab.github.io/grok-animation-teaching/enoden-sunset.html</a></p>
     <ul class="files">
      <li><a href="enoden-sunset.html">enoden-sunset.html</a>（根目錄）</li>
      <li><a href="storyboard.json">storyboard.json</a>（根目錄分鏡）</li>
      <li><a href="examples/enoden-sunset/storyboard.json">examples/enoden-sunset/storyboard.json</a></li>
-     <li><a href="prompts/enoden-sunset.md">prompts/enoden-sunset.md</a></li>
     </ul>
    </article>
    <article class="case" id="close-reading">
@@ -119,13 +118,11 @@ ol,ul{padding-inline-start:1.3em;margin:0 0 12px}li{margin:4px 0}
     </a>
     <a class="play" href="close-reading.html"><span class="tri" aria-hidden="true"></span>立即播放</a>
     <p class="desc">打開即開始播放畫面。若瀏覽器擋住聲音，第一次點擊會從當時的時間開始語音；再點一次，從 0 重播。</p>
-    <p class="desc">54 秒、1920×1080、Canvas＋GSAP、含語音解說。結尾有石頭哥品牌。</p>
-    <p class="small"><a href="https://whocare-lab.github.io/claude-animation-teaching/close-reading.html">https://whocare-lab.github.io/claude-animation-teaching/close-reading.html</a></p>
+    <p class="small"><a href="https://whocare-lab.github.io/grok-animation-teaching/close-reading.html">https://whocare-lab.github.io/grok-animation-teaching/close-reading.html</a></p>
     <ul class="files">
      <li><a href="close-reading.html">close-reading.html</a>（根目錄）</li>
      <li><a href="examples/close-reading/storyboard.json">examples/close-reading/storyboard.json</a></li>
      <li><a href="examples/close-reading/narration.json">examples/close-reading/narration.json</a></li>
-     <li><a href="prompts/close-reading.md">prompts/close-reading.md</a></li>
     </ul>
     <div class="thumbs">
      <a href="close-reading.html"><img src="examples/close-reading/still-02.jpg" width="1920" height="1080" alt="彩色標註 PDF，黃綠藍紅四色"></a>
@@ -136,171 +133,12 @@ ol,ul{padding-inline-start:1.3em;margin:0 0 12px}li{margin:4px 0}
  </div>
 </section>
 
-<section class="band alt" id="case-prompts">
- <div class="wrap">
-  <h2>這兩支的完整提示詞</h2>
-  <p>按「複製」貼上即可。案例 2 含主提示詞與後續微調。</p>
-  <article class="pc">
-<div class="ph"><div><h3>江之島電鐵線・夕陽海景列車｜完整提示詞<span class="tag">可複製</span></h3><p>製作 enoden-sunset.html 時使用的完整提示詞。</p><p><a href="prompts/enoden-sunset.md">原始檔</a></p></div>
-<button class="cp" type="button">複製</button></div>
-<pre>你是一位專業的電影感動畫導演與 Three.js 工程師。請為我製作一支「江之島電鐵線（Enoden）夕陽海景列車」的短片。
-
-【1. 角色與觀眾】
-- 角色：電影感動畫導演
-- 觀眾：喜歡灌籃高手、鎌倉風景、或想看程式碼生成動畫的人
-- 語氣：電影感、安靜而優美
-- 深度：以畫面與氛圍為主，旁白極少或無旁白
-
-【2. 成品規格】
-- 解析度：1920 × 1080（橫式電影感）
-- 幀率：30 fps
-- 總長度：約 24–30 秒
-- 輸出形式：單一自包含 HTML 檔（Three.js），可直接在瀏覽器開啟播放
-
-【3. 設計系統】
-- 主色調：夕陽金橙、海面深藍、Enoden 經典綠白車身
-- 光線：黃金時刻轉黃昏，海面有反射
-- 風格：電影感、真實氛圍、略帶懷舊（呼應灌籃高手）
-- 字型（如有字幕）：Noto Sans TC
-
-【4. 分鏡 JSON（請先產出）】
-請先產出完整 storyboard.json，再寫程式。建議結構如下（可微調）：
-
-{
-  &quot;scenes&quot;: [
-    {
-      &quot;id&quot;: &quot;scene-01&quot;,
-      &quot;duration_sec&quot;: 5,
-      &quot;visual_intent&quot;: &quot;夕陽下的海面與遠方 Enoden 列車駛來&quot;,
-      &quot;camera&quot;: &quot;低角度海景，列車由遠而近&quot;,
-      &quot;transition_in&quot;: &quot;fade&quot;
-    },
-    {
-      &quot;id&quot;: &quot;scene-02&quot;,
-      &quot;duration_sec&quot;: 6,
-      &quot;visual_intent&quot;: &quot;列車經過平交道，警報燈閃爍，欄杆放下&quot;,
-      &quot;camera&quot;: &quot;平交道側邊跟拍&quot;,
-      &quot;transition_in&quot;: &quot;cut&quot;
-    },
-    {
-      &quot;id&quot;: &quot;scene-03&quot;,
-      &quot;duration_sec&quot;: 8,
-      &quot;visual_intent&quot;: &quot;列車駛過鎌倉高校前站月台，可見站名與海景&quot;,
-      &quot;camera&quot;: &quot;月台或軌道側邊，列車通過&quot;,
-      &quot;transition_in&quot;: &quot;smooth&quot;
-    },
-    {
-      &quot;id&quot;: &quot;scene-04&quot;,
-      &quot;duration_sec&quot;: 7,
-      &quot;visual_intent&quot;: &quot;列車沿海岸線繼續前行，夕陽灑在車窗與海面上&quot;,
-      &quot;camera&quot;: &quot;車內或車外追蹤鏡頭&quot;,
-      &quot;transition_in&quot;: &quot;fade&quot;
-    }
-  ]
-}
-
-【5. 動畫語彙】
-- 列車移動：平滑且有速度感
-- 海面：輕微波浪與夕陽反射
-- 平交道：警報燈閃爍、欄杆動畫
-- 緩動：以自然慣性為主，避免過度彈跳
-- 整體節奏：安靜、電影感，不要太快
-
-【6. 技術約束】
-- 使用 Three.js（建議 WebGL 或 WebGPU）
-- 所有模型、材質、燈光、海面、天空、列車皆以程式碼生成
-- 禁止使用外部圖片、GLTF、音檔
-- 禁止 Math.random() 與 Date.now()，確保每次渲染結果一致
-- 程式需可直接在瀏覽器開啟並自動播放
-
-【7. 素材規則】
-- Enoden 列車外觀：以經典綠白配色為主（可程序化簡化）
-- 站名「鎌倉高校前」需可辨識
-- 場景包含：平交道、海岸線、夕陽、海面反射
-- 全部元素皆以程式生成
-
-【8. 驗收標準】
-完成後請自行檢查：
-1. 列車是否順暢通過場景
-2. 平交道與站台是否清楚可辨
-3. 夕陽與海面氛圍是否到位
-4. 畫面是否有明顯穿模或閃爍
-5. 總長度是否落在 24–30 秒
-
-請依以下順序執行：
-1. 先產出完整的 storyboard.json
-2. 再產出可直接執行的單一 HTML 檔（含 Three.js 程式碼）</pre>
-</article>
-<article class="pc">
-<div class="ph"><div><h3>英文文獻輕鬆讀｜主提示詞<span class="tag">可複製</span></h3><p>製作 close-reading.html 的主提示詞。</p><p><a href="prompts/close-reading.md">原始檔</a></p></div>
-<button class="cp" type="button">複製</button></div>
-<pre>你是專業的教學動畫導演。請為「英文文獻輕鬆讀：免費 AI Skill close-reading」製作一支橫式教學影片。
-
-【1. 角色與觀眾】
-- 角色：教學動畫導演
-- 觀眾：博士生、研究生、需要精讀英文文獻的人
-- 語氣：清晰、實用、有點親切
-
-【2. 成品規格】
-- 解析度：1920 × 1080
-- 幀率：30 fps
-- 總長度：約 45–60 秒
-- 形式：自包含 HTML（GSAP 或 Three.js 皆可）
-
-【3. 設計系統】
-- 主色：深藍 #0D1B2A、強調色 #00D4FF、卡片白
-- 字型：Noto Sans TC
-- 風格：清晰卡片式教學動畫
-
-【4. 分鏡 JSON（請先產出）】
-請產出完整 storyboard.json，建議結構：
-- 開場：痛點（每週要讀多篇英文文獻）
-- 介紹 Skill：上傳 PDF + 說「請精讀這篇文獻」
-- 三大產出：
-  1. 精讀卡（.md）— 固定格式、含主張/證據/詮釋
-  2. 彩色標註 PDF — 黃綠藍紅四色
-  3. 逐段中英對照
-- 使用方式：GitHub 連結 whocare-lab/close-reading
-- 結尾：鼓勵試用
-
-【5. 動畫語彙】
-- 卡片進出使用 0.6s ease-out
-- 重點文字以數字或關鍵詞突出
-- 避免隨機動畫
-
-【6. 技術約束】
-- 禁止 Math.random() 與 Date.now()
-- 全部以程式碼生成
-
-【7. 驗收標準】
-- 三大功能清楚可辨
-- 節奏適合教學
-- 總長控制在 60 秒內
-
-請先產出 storyboard.json，再產出完整可執行的 HTML 檔。</pre>
-</article>
-<article class="pc">
-<div class="ph"><div><h3>英文文獻輕鬆讀｜後續微調<span class="tag">可複製</span></h3><p>同一支影片的後續微調：語音、結尾品牌、打開即播放。</p><p><a href="prompts/close-reading.md">原始檔</a></p></div>
-<button class="cp" type="button">複製</button></div>
-<pre>後續微調（同一支影片）：
-
-一、整部影片幫我添加語音解說。
-二、希望最後一頁底下簡短一點，幫我石頭哥呈現品牌形象。
-石頭哥 元智DBA博士生｜教育部部定講師｜27年半導體品管副處｜元智大學業師｜明新科大講師
-https://vocus.cc/user/@iiStone
-
-三、HTML 第一頁不要「點一下播放」全畫面。打開就直接開始播放畫面。</pre>
-</article>
- </div>
-</section>
-
 <nav class="scroll" aria-label="章節">
  <a href="#films">兩支影片</a>
  <a href="#why">原理</a>
  <a href="#pipeline">產線</a>
  <a href="#params">八參數</a>
  <a href="#reels">24 秒 Reels</a>
- <a href="#prompts">提示詞 A–G</a>
  <a href="#grok">Grok</a>
  <a href="#tips">注意事項</a>
  <a href="#pages">Pages</a>
@@ -380,7 +218,7 @@ https://vocus.cc/user/@iiStone
   <h2>改做 24 秒直式 Reels：要調哪些地方</h2>
   <p>產線不變，但規格要整套換掉。24 秒只夠講「一個觀點」，不是一堂課。</p>
   <table class="stack">
-   <thead><tr><th>項目</th><th>教學長片（A）</th><th>24 秒 Reels（G）</th></tr></thead>
+   <thead><tr><th>項目</th><th>教學長片</th><th>24 秒 Reels</th></tr></thead>
    <tbody>
     <tr><td>畫面</td><td>1920×1080 橫式</td><td>1080×1920 直式</td></tr>
     <tr><td>幕數</td><td>每幕 4–10 秒，很多幕</td><td>4–5 幕：鉤子 → 2–3 個重點 → 收尾</td></tr>
@@ -391,196 +229,14 @@ https://vocus.cc/user/@iiStone
     <tr><td>結尾</td><td>總結</td><td>最後一句可以回扣開頭，方便重複播放</td></tr>
    </tbody>
   </table>
-  <div class="note">做 Reels 的順序：先用 <b>G</b> 產出分鏡與旁白 → 確認後再做畫面；要配音、字幕、輸出 MP4，就用 <b>C</b>，並說明「規格依 G」。這些提示詞可以在 Grok／Grok Bot 使用。</div>
- </div>
-</section>
-
-<section class="band" id="prompts">
- <div class="wrap">
-  <h2>提示詞 A–G（按「複製」直接貼上）</h2>
-  <p>【　】裡的內容請換成你自己的。建議順序：教學長片 B → A 或 C → D → E → F。24 秒 Reels 直接用 G。可以在 Grok／Grok Bot 使用。</p>
-  <article class="pc">
-<div class="ph"><div><h3>A｜八參數總提示（填空版）<span class="tag">Grok／Grok Bot 皆可</span></h3><p>一次給齊八個參數。它會先交分鏡給你確認，再開始做。</p><p><a href="prompts/A-eight-params.md">原始檔</a></p></div>
-<button class="cp" type="button">複製</button></div>
-<pre>你是一位資深動態圖像導演兼前端動畫工程師。請依下列八個參數，替我製作一支教學動畫。開始寫任何程式之前，先完成第 4 項的分鏡 JSON 給我確認，確認後再往下做。
-
-【1 角色與觀眾】
-觀眾：【例：剛接觸 AI 的大學生】
-語氣：【例：清楚、溫和、像老師上課，不用行銷口吻】
-主題：【例：什麼是生成式 AI】
-
-【2 成品規格】
-解析度 1920×1080（直式短影音改 1080×1920）、30 fps、總長約【90】秒，輸出 MP4（H.264）。
-
-【3 設計系統】
-背景 #F4F1EA；主文字 #111111；強調色 #19C3E6；輔助色 #7C3AED、#F05A3A。
-字型：Noto Sans TC（中文）、JetBrains Mono（程式碼）。
-四周安全邊界 80 px；字級只用四種：標題 64、副標 40、內文 32、註解 22 px。
-
-【4 分鏡 JSON】
-先產出 storyboard.json，每一幕包含：id、narration（旁白全文）、visual_intent（畫面要表達什麼）、duration_sec（秒數）、transition_in（與上一幕如何銜接）。
-每幕 4–10 秒；中文旁白以每秒 4–5 字估算，秒數要和旁白長度相符。
-
-【5 動畫語彙】
-進場 0.6 秒 ease-out；退場 0.4 秒 ease-in；轉場以 0.5 秒淡入淡出或左右推移為主；每幕最多一個主要動作。
-
-【6 技術約束】
-使用 HTML + CSS + GSAP，以時間軸宣告每個元素「第幾秒、在哪裡、做什麼」。
-畫面只能由時間 t 決定：禁止 Math.random()、Date.now() 與任何即時時間；同一個 t 每次渲染結果必須完全相同。
-
-【7 素材規則】
-只使用自行繪製的圖形、內建 SVG 圖示或我提供的檔案；不使用來源或授權不明的圖片、商標與人物肖像。引用網頁截圖時，標示來源與擷取日期。
-
-【8 驗收標準】
-每完成一幕，擷取該幕開頭、中間、結尾三張畫面並自行檢查：
-1. 文字沒有超出框線或安全邊界
-2. 元素對齊
-3. 中文沒有變成方塊（缺字）
-4. 字幕與畫面重點不互相遮擋
-有問題就自行修正並重新截圖，直到全部通過，再回報檢查結果。
-
-原則：形容詞不如數字。凡是「流暢一點、大一點、快一點」這類描述，都換成具體秒數、像素或色碼。
-</pre>
-</article>
-<article class="pc">
-<div class="ph"><div><h3>B｜分鏡 JSON 產生器<span class="tag">Grok／Grok Bot（對話裡即可）</span></h3><p>把文章、講稿或重點變成分鏡表。手機上就能完成。</p><p><a href="prompts/B-storyboard-json.md">原始檔</a></p></div>
-<button class="cp" type="button">複製</button></div>
-<pre>請把下列內容改寫成教學動畫的分鏡表，只輸出一份合法的 JSON，不要其他說明。
-
-主題：【貼上主題】
-觀眾：【誰會看】
-總長：【例：90】秒
-原始內容：
-【貼上文章、講稿或重點】
-
-格式：
-{
-  &quot;title&quot;: &quot;&quot;,
-  &quot;total_sec&quot;: 0,
-  &quot;scenes&quot;: [
-    {
-      &quot;id&quot;: &quot;scene-01&quot;,
-      &quot;narration&quot;: &quot;旁白全文&quot;,
-      &quot;visual_intent&quot;: &quot;這一幕畫面要讓觀眾看懂什麼&quot;,
-      &quot;on_screen_text&quot;: &quot;畫面上的關鍵字（10 字內）&quot;,
-      &quot;duration_sec&quot;: 0,
-      &quot;transition_in&quot;: &quot;與上一幕怎麼接&quot;
-    }
-  ]
-}
-
-規則：
-1. 每幕只講一個重點，4–10 秒。
-2. duration_sec 以中文每秒 4–5 字估算，所有幕加總等於 total_sec（誤差 ±3 秒）。
-3. 旁白用口語，避免無法朗讀的符號。
-4. 不新增原始內容沒有的事實或數據；不確定之處在 visual_intent 註明「待確認」。
-</pre>
-</article>
-<article class="pc">
-<div class="ph"><div><h3>C｜完整產線（給 Grok Bot）<span class="tag">Grok Bot</span></h3><p>在電腦的專案資料夾執行。每一步完成會先回報，不會一口氣跑到底。</p><p><a href="prompts/C-full-pipeline.md">原始檔</a></p></div>
-<button class="cp" type="button">複製</button></div>
-<pre>請在目前資料夾建立一條「程式碼拍動畫」產線，依序完成。每一步做完先告訴我結果，再繼續下一步。
-
-0. 環境：檢查 Node.js、ffmpeg、Python 是否已安裝；缺少就列出安裝指令讓我決定，不要自行更改系統設定。
-1. 分鏡：讀取 storyboard.json；若不存在，請我提供主題與內容，產生後先讓我確認。
-2. 設計系統：若有 design.md 就照它；沒有就用：1920×1080、30 fps、背景 #F4F1EA、文字 #111111、強調 #19C3E6、字型 Noto Sans TC、四周安全邊界 80 px、進場 0.6 秒 ease-out。
-3. 畫面：每一幕做成 HTML + GSAP 場景。所有動畫由一條暫停（paused）的 GSAP timeline 控制，並提供 window.seek(t) 讓外部指定時間。禁止 Math.random()、Date.now()。
-4. 預覽與自檢：用 Playwright 開啟頁面，每幕擷取開頭、中間、結尾三張截圖存到 checks/，自己查看是否有文字超框、未對齊、中文缺字；有問題就修正並重新截圖，最多 3 輪，最後列出仍未解決的問題。
-5. 配音：依 storyboard 的 narration 產生配音稿 voice_script.txt（標註停頓與語氣）。若環境變數 ELEVENLABS_API_KEY 存在，再呼叫 API 產生每幕音檔；不存在就停在這一步，告訴我需要什麼。不要把金鑰寫進任何檔案。
-6. 時間戳：用 faster-whisper（language=&quot;zh&quot;，word_timestamps=True）取得每個字的開始與結束時間。以 storyboard 原文為正確文字，只採用 Whisper 的時間，輸出 words.json 與 subtitles.srt。
-7. 音畫同步：依 words.json 調整每幕長度，讓重點動畫剛好在念到關鍵詞時出現。
-8. 渲染：以 30 fps 逐格呼叫 seek(t) 截圖，再用 ffmpeg 合併畫面、音軌與字幕，輸出 output/final.mp4（H.264、yuv420p、-preset veryfast）。
-9. 回報：影片總長、檔案位置、自檢結果，以及沒有完成或需要我確認的事項。
-</pre>
-</article>
-<article class="pc">
-<div class="ph"><div><h3>D｜自我驗收迴圈<span class="tag">畫面有問題時用</span></h3><p>讓它重新截圖、逐項自查並修正，品質差距主要拉開在這一步。</p><p><a href="prompts/D-self-check.md">原始檔</a></p></div>
-<button class="cp" type="button">複製</button></div>
-<pre>請重新渲染第【N】幕，擷取第【秒數】秒的畫面，逐項檢查後回報「通過／未通過」：
-1. 有沒有文字超出外框，或距離畫面邊緣少於 80 px？
-2. 同一列元素的上緣或中線是否對齊（誤差 4 px 以內）？
-3. 中文是否全部正常顯示，沒有方塊或被替換字型？
-4. 字幕是否遮住畫面重點？
-5. 顏色是否只使用設計系統內的色碼？
-未通過的項目請直接修正，修正後再截圖確認一次，並說明修改了哪些檔案、哪幾行。
-</pre>
-</article>
-<article class="pc">
-<div class="ph"><div><h3>E｜配音稿標註（讓 AI 聲音不像機器）<span class="tag">Grok／Grok Bot（對話裡即可）</span></h3><p>機械感多半不是音色問題，而是語調太平、沒有停頓與呼吸。</p><p><a href="prompts/E-voice-script.md">原始檔</a></p></div>
-<button class="cp" type="button">複製</button></div>
-<pre>請把下列旁白改寫成適合 AI 語音合成的配音稿，讓聲音有起伏、停頓和呼吸，不要像機器朗讀。
-
-旁白：
-【貼上 narration】
-
-要求：
-1. 不改變原意與重點用詞，只調整斷句與標註。
-2. 長句拆成每句 20 字以內；換氣處加「，」，轉折或重點前加「……」製造停頓。
-3. 句首用方括號標示語氣，例如 [疑問]、[強調]、[放慢]、[輕聲帶過]、[微笑]。
-4. 數字與英文縮寫改成念法（例：GPT 寫成「G P T」，0.6 寫成「零點六」）。
-5. 另附一版：把方括號標籤換成我使用的語音工具支援的格式（工具：【例：ElevenLabs v3】）。若你不確定該工具支援哪些標籤，請直接說明，並保留中文標註版。
-</pre>
-</article>
-<article class="pc">
-<div class="ph"><div><h3>F｜逐字字幕對齊<span class="tag">Grok Bot</span></h3><p>已有配音檔和原稿時使用。Whisper 只負責時間，文字以原稿為準。</p><p><a href="prompts/F-subtitle-align.md">原始檔</a></p></div>
-<button class="cp" type="button">複製</button></div>
-<pre>我有一段配音檔【voice.mp3】和對應的原稿【script.txt】。請：
-1. 用 faster-whisper（模型 small 以上，language=&quot;zh&quot;，word_timestamps=True）取得每個字的時間戳。
-2. 以原稿為正確文字逐字對齊；Whisper 只提供時間，不採用它辨識出的錯字。
-3. 輸出 words.json（每字 text、start、end）與 subtitles.srt（每行不超過 16 字，在標點處斷行，每行最短顯示 1 秒）。
-4. 列出對齊信心較低的段落（原稿與辨識結果差異大的地方），讓我人工確認。
-</pre>
-</article>
-<article class="pc">
-<div class="ph"><div><h3>G｜24 秒直式 Reels 版（八參數）<span class="tag">Grok／Grok Bot 皆可</span></h3><p>給 Threads、IG Reels 用的短版。先交分鏡與旁白讓你確認，再做畫面。</p><p><a href="prompts/G-reels-24s.md">原始檔</a></p></div>
-<button class="cp" type="button">複製</button></div>
-<pre>你是一位短影音導演兼前端動畫工程師。請依下列八個參數，替我製作一支 24 秒的直式 Reels 動畫。寫程式之前，先交出第 4 項的分鏡 JSON 和完整旁白給我確認。
-
-【1 角色與觀眾】
-觀眾：【例：在 Threads 滑手機的上班族】
-想傳達的一個觀點：【例：做影片前先寫分鏡，比直接叫 AI 做更穩】
-語氣：【例：像朋友聊天，直接、不說教】
-
-【2 成品規格】
-1080×1920 直式、30 fps、總長 24 秒（誤差 ±1 秒），輸出 MP4（H.264）。
-
-【3 設計系統】
-背景 #111111；主文字 #FFFFFF；強調色 #19C3E6；提醒色 #F05A3A。
-字型：Noto Sans TC。字級：主標 96 px、重點字 72 px、字幕 56 px。
-安全區：上方 250 px、下方 400 px、右側 140 px 不放文字與重點，避開 App 介面按鈕。
-
-【4 分鏡 JSON】
-4–5 幕，結構：鉤子（0–2 秒，丟出問題或反差）→ 2–3 個重點 → 收尾（最後一句回扣開頭）。
-每幕欄位：id、narration、on_screen_text（10 字內）、visual_intent、duration_sec、transition_in。
-旁白總字數 80–100 字；所有幕秒數加總為 24。
-
-【5 動畫語彙】
-每幕只有一個主要動作；文字進場 0.4 秒 ease-out；轉場 0.3 秒；節奏偏快，但重點字要停留至少 1.2 秒讓人讀完。
-
-【6 技術約束】
-HTML + CSS + GSAP，所有動畫由一條暫停的 timeline 控制，提供 window.seek(t)。禁止 Math.random()、Date.now()；同一個 t 每次渲染結果相同。
-
-【7 素材規則】
-只用自行繪製的圖形、SVG 圖示或我提供的檔案；不用授權不明的圖片、商標與人物肖像。
-
-【8 驗收標準】
-每幕擷取開頭、中間、結尾三張畫面自行檢查：
-1. 文字不進入安全區、不超框
-2. 重點字在手機上一眼看得清楚
-3. 中文沒有變成方塊
-4. 靜音觀看時，只看字幕也能懂這支影片
-有問題就自行修正並重新截圖，全部通過後回報。
-
-原則：形容詞不如數字。
-</pre>
-</article>
+  <div class="note">做 24 秒直式 Reels 時，產線不變：先把分鏡與旁白定稿，確認後再做畫面；要配音、字幕、輸出 MP4，就沿同一套規格往下做。這套做法可以在 Grok／Grok Bot 使用。</div>
  </div>
 </section>
 
 <section class="band alt" id="grok">
  <div class="wrap">
   <h2>這兩支影片是用 Grok 與 Grok Bot 做成的</h2>
-  <p>江之島電鐵線・夕陽海景列車，以及英文文獻輕鬆讀，都是用 Grok 與 Grok Bot 做成的。上面的 A–G 提示詞可以在 Grok／Grok Bot 使用。</p>
+  <p>江之島電鐵線・夕陽海景列車，以及英文文獻輕鬆讀，都是用 Grok 與 Grok Bot 做成的。上面的做法也可以在 Grok／Grok Bot 使用。</p>
   <p>複雜整支用較強的模型、日常微調用較快的模型，以官方模型頁為準。</p>
  </div>
 </section>
@@ -602,13 +258,12 @@ HTML + CSS + GSAP，所有動畫由一條暫停的 timeline 控制，提供 wind
 <section class="band alt" id="tree">
  <div class="wrap">
   <h2>資料夾結構</h2>
-  <pre>claude-animation-teaching/
+  <pre>grok-animation-teaching/
 ├─ index.html                         這份講義
 ├─ README.md
 ├─ enoden-sunset.html                 案例 1，根目錄可播放
 ├─ close-reading.html                 案例 2，根目錄可播放
 ├─ storyboard.json                    案例 1 分鏡（根目錄）
-├─ prompts/                           A–G 與兩支案例的完整提示詞
 └─ examples/
    ├─ enoden-sunset/                  說明、分鏡、still.jpg（沒有 HTML）
    └─ close-reading/                  說明、分鏡、旁白、三張靜態畫面（沒有 HTML）</pre>
@@ -620,49 +275,21 @@ HTML + CSS + GSAP，所有動畫由一條暫停的 timeline 控制，提供 wind
   <h2>線上頁面</h2>
   <p>GitHub Pages 已由 <code>main</code> 分支的根目錄提供：</p>
   <ul>
-   <li><a href="https://whocare-lab.github.io/claude-animation-teaching/">https://whocare-lab.github.io/claude-animation-teaching/</a></li>
-   <li><a href="https://whocare-lab.github.io/claude-animation-teaching/enoden-sunset.html">https://whocare-lab.github.io/claude-animation-teaching/enoden-sunset.html</a></li>
-   <li><a href="https://whocare-lab.github.io/claude-animation-teaching/close-reading.html">https://whocare-lab.github.io/claude-animation-teaching/close-reading.html</a></li>
+   <li><a href="https://whocare-lab.github.io/grok-animation-teaching/">https://whocare-lab.github.io/grok-animation-teaching/</a></li>
+   <li><a href="https://whocare-lab.github.io/grok-animation-teaching/enoden-sunset.html">https://whocare-lab.github.io/grok-animation-teaching/enoden-sunset.html</a></li>
+   <li><a href="https://whocare-lab.github.io/grok-animation-teaching/close-reading.html">https://whocare-lab.github.io/grok-animation-teaching/close-reading.html</a></li>
   </ul>
   <p>若要重新指定來源：倉庫 Settings → Pages → Source 選 Deploy from a branch → Branch 選 <code>main</code>、資料夾選 <code>/ (root)</code> → Save。約 1–3 分鐘生效。</p>
   <p class="small">用 iPhone 操作：用 Safari 開 github.com，點網址列左邊的「大小」圖示，選「要求桌面版網站」，就看得到 Settings。GitHub App 不能設定 Pages。</p>
-  <p><a href="https://github.com/whocare-lab/claude-animation-teaching">倉庫</a> · <a href="https://github.com/whocare-lab/claude-animation-teaching/blob/main/README.md">README</a></p>
+  <p><a href="https://github.com/whocare-lab/grok-animation-teaching">倉庫</a> · <a href="https://github.com/whocare-lab/grok-animation-teaching/blob/main/README.md">README</a></p>
  </div>
 </section>
 
 <footer class="band">
  <div class="wrap">
   <p class="small brand">石頭哥｜元智DBA博士生｜教育部部定講師｜27年半導體品管副處｜元智大學業師｜明新科大講師<br><a href="https://vocus.cc/user/@iiStone">https://vocus.cc/user/@iiStone</a></p>
-  <p class="small">歡迎分享，請保留出處「石頭哥／whocare-lab」。提示詞可自由修改使用。</p>
+  <p class="small">歡迎分享，請保留出處「石頭哥／whocare-lab」。</p>
  </div>
 </footer>
-<script>
-document.addEventListener('click', (e) => {
-  const b = e.target.closest('button.cp');
-  if (!b) return;
-  const txt = b.closest('article').querySelector('pre').textContent;
-  const done = (ok) => {
-    b.textContent = ok ? '已複製' : '請長按文字手動複製';
-    b.classList.toggle('ok', ok);
-    setTimeout(() => { b.textContent = '複製'; b.classList.remove('ok'); }, 2200);
-  };
-  const fallback = () => {
-    const ta = document.createElement('textarea');
-    ta.value = txt;
-    ta.setAttribute('readonly', '');
-    ta.style.position = 'fixed';
-    ta.style.opacity = '0';
-    document.body.appendChild(ta);
-    ta.select();
-    let ok = false;
-    try { ok = document.execCommand('copy'); } catch (err) {}
-    ta.remove();
-    return ok;
-  };
-  if (navigator.clipboard && navigator.clipboard.writeText) {
-    navigator.clipboard.writeText(txt).then(() => done(true), () => done(fallback()));
-  } else done(fallback());
-});
-</script>
 </body>
 </html>
