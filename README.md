@@ -8,14 +8,6 @@
 
 ---
 
-## 致謝
-
-這份教學整理自《數位敘事力期刊》在 Facebook 公開分享的 Reels 影片與提示詞。感謝原作者無私分享，讓我有機會把內容重新組織成更容易複製使用的教學頁面。
-
-原影片連結：https://www.facebook.com/share/v/1DBkA1pYDP/?mibextid=wwXIfr
-
----
-
 ## 先看兩支影片
 
 ### 1. 江之島電鐵線・夕陽海景列車
@@ -54,6 +46,10 @@ frame(t) = f(狀態, t)
 ```
 
 所以可以用 HTML + CSS + GSAP（或 Remotion、Manim）寫出「第幾秒、哪個東西、移到哪裡」，讓瀏覽器畫出每一格，再用程式逐格截圖、交給 ffmpeg 合成影片。這叫做宣告式動畫。
+
+**本教學內容整理自《數位敘事力期刊》公開分享的 Reels 影片與提示詞，特此致謝。**
+
+原影片連結：<https://www.facebook.com/share/v/1DBkA1pYDP/?mibextid=wwXIfr>
 
 ## 二、產線七步驟
 
