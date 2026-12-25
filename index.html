@@ -80,6 +80,10 @@ pre{margin:0;background:var(--code);color:var(--codeink);padding:16px 18px;font:
 footer{border-top:1px solid var(--line)}
 ol,ul{padding-inline-start:1.3em;margin:0 0 12px}li{margin:4px 0}
 @media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute);font-size:12.5px}.stack td:empty{display:none}}
+@media(max-width:900px){
+  .band a,.band li,.band p,.stack td{overflow-wrap:anywhere}
+  .formula{white-space:normal;overflow-wrap:anywhere}
+}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
